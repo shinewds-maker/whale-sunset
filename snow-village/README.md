@@ -1,0 +1,7 @@
+# 해 질 무렵 눈 덮인 산속 마을
+
+`snow-village-dusk.png` (2560x1440), Blender 5.3.1 Cycles.
+
+[cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender) (MIT) 의 `examples/village` 를 바탕으로
+카메라, 해의 방향, 구름, 연기, 색 보정을 바꾼 장면입니다. 이 폴더에는 바뀐 파일만 있습니다.
+다시 만들려면 원본 예제의 README 1~3단계 뒤에 이 폴더의 파일을 프로젝트에 덮어쓰고 `./still.sh out 2560 64 10` 을 실행합니다.
