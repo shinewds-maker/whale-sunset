@@ -13,3 +13,7 @@
 - `film/shot.json`: 카메라 이동
 - `film/assets/dressing.py`: 길 위 사람들의 걷기
 - `film/pipeline/plume.py`: 움직이는 굴뚝 연기 (`comp.py --plume`으로 사용)
+
+## 눈 내리는 영상 (`snow-village-snowfall.mp4`)
+
+위 영상의 완성 프레임에 `film/pipeline/snowfall.py`로 눈을 입혔습니다. 다시 렌더하지 않으며, `--amount`로 눈의 양을 조절합니다(이 영상은 1.5).
